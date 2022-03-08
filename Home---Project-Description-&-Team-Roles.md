@@ -1,8 +1,8 @@
 # Welcome to the just_here_for_cakes wiki!
 ---
-# Project Description
+# Project Description:
 ---
-# Team Roles
+# Team Roles:
 | Team Member | Team Role |
 | ----------- | --------- |
 | Saathvika   | Title     |
