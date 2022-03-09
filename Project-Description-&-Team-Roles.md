@@ -5,8 +5,9 @@
 # Team Roles:
 | Team Member | Team Role |
 | ----------- | --------- |
-| Saathvika   | Title     |
-| Linda       | Title     |
-| Isabella    | Title     |
-| Daniel      | Title     |
-| Jason       | Title     |
+| Saathvika   | Technical Officer     |
+| Linda       | Design Manager     |
+| Isabella    | GitHub Manager     |
+| Daniel      | Scrum Master     |
+| Jason       | Deployment Manager     |
+
